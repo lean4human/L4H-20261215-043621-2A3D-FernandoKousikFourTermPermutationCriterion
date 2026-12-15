@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "8276c86051c733062e8d8f5f5fa1198b05f94942a1662ad96f00d2c8994fc816",
-      "source": {
-        "revision": "eed4962591b59ba6740abe02a8fe4f8f3f4ce689",
-        "path": "README.md",
-        "sha256": "2bdf50183bae91492ab329ddcf959f8fe336ddbed7e2f257bbd74f9c02329ef8",
-        "authors": [
-          "Neranga Fernando",
-          "Bhitali Kousik"
-        ],
-        "locator": "Section 6, Question 6.4, printed and PDF page 17",
-        "prior_credit": "Fernando and Kousik posed the question and recorded the quartic-base degree-four example in Table 1. Zixuan He proved the complete classification in Theorem 1."
-      },
       "reading": {
         "en": {
           "statement": "**Original question.** In *A further study of polynomial* $g_{n,q}$ *over finite fields*, Fernando and Kousik ask which even prime powers $q>2$ and integers $e>2$ make the displayed polynomial a permutation of the field of cardinality $q^e$.\n\n**Formalized classification.** He’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\\not\\equiv9\\pmod{12}$, and the binary determinant specified below is one.",
@@ -36,7 +23,44 @@
           "title": "Fernando–Kousik 问题 6.4：四项指数族的置换判据",
           "value": "目标刻画原题中每个偶素数幂所对应的扩张次数排除与显式算术检验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "q=4 与 e=3 是最小的基域阶和扩张次数。q=4、e=3 有碰撞。e=4 是唯一剩余度数，e=6 由有限证书及统一估计排除，偶 e≥8 有严格为正的计数。最小被同余排除的 h=9。可逆性与满秩是不同条件，h=3 的四次分支中 c 可逆且代换矩阵奇异。",
+        "correspondence": {
+          "conclusion": "求值是 K 的置换当且仅当 e=4、h 模 12 的余数不为 9，且代换矩阵行列式为一。",
+          "correspondence": "修订 9 的 README 第 5、31 行与登记逐字一致，均给出偶素数幂 q>2、整数 e>2，并询问多项式何时置换整个 q^e 阶域。第 7、33 行以独立的段落标签引出 He 定理 1 的形式化分类。第 7、15、17 行与双语登记定义对应 Target 第 5–33 行。n 是由 q 与 e 决定的指数，目标直接取第 6.4 题所展示的多项式。八项成对摘录均从修订 9 的 README 与 Target 逐字提取。",
+          "definitions": "原文第 2 节定义 S₀=0 和 S_j 的 Frobenius 幂和。冻结目标用求值表达置换。He 第 2 节式（3）与第 3 节固定二元商环、b、a、c、逆元代表及代换矩阵。",
+          "hypotheses": "任取 h≥2、e≥3 及阶为 (2^h)^e 的有限域 K。q=2^h。仅在四次扩张且余类合格的判据分支使用 c 的可逆性。",
+          "reviewer": "site-review-3gKZBtmIfY9M0pBqckMwenSuiUht9e80o_l35L07vNo",
+          "scope": "覆盖第 6.4 题所有允许的参数，含 q=4、e=3、e=6 及未通过同余或行列式的情形。表 1 的 4387 行给出一个正例。upstream.lean 的等价式对应第 6.2 题。 https://arxiv.org/pdf/2606.01037v1#page=17 https://zenodo.org/api/records/24669699/files/Trace%20fibers%20and%20exact%20permutation%20criteria%20for%20exponent%20families.pdf/content#page=3",
+          "source_statement": "Fernando–Kousik 的 arXiv:2606.01037v1 第 6 节第 6.4 题见印刷及 PDF 第 17 页。原问给定偶素数幂 q>2 与整数 e>2、四项指数 n 和三项 g_{n,q}，要求找出 g_{n,q} 在阶为 q^e 的有限域上诱导置换的条件。He 第 3.1 节定理 1 给出充要判据。 https://arxiv.org/pdf/2606.01037v1#page=17 https://zenodo.org/api/records/24669699/files/Trace%20fibers%20and%20exact%20permutation%20criteria%20for%20exponent%20families.pdf/content#page=3"
+        },
+        "dependencies": "Target 导入 Mathlib 并定义闭合的 Prop。书面对应使用有限域的唯一性、迹纤维、标量轨道及 He 的全部三项判据。复算使用二元多项式余式和有限域精确运算。",
+        "domains": "h、e 为自然数并受下界约束。求值域是 K。行列式在 ZMod 2 上取值，矩阵行列都取 Fin (q^2)，逆元代表属于二元多项式环。",
+        "evidence": {
+          "audit_sha256": "97b7f24fcbfcd4a3a4171bf63ffe94bcefbe0ad1ae8799c20dc6892098db5dd5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f9c108f12ca5555cc7e9499805fe5b93b681b024193468a0632d820f0eb4bc64"
+        },
+        "nonvacuity": "表 1 的 (4387,4;4) 对应 h=2、e=4。复算二元矩阵满秩并在 256 阶有限域中验证输出互异。",
+        "preparer": "site-publication-eed4962591b59ba6740abe02a8fe4f8f3f4ce689",
+        "reviewer": "site-review-3gKZBtmIfY9M0pBqckMwenSuiUht9e80o_l35L07vNo",
+        "source_sha256": "2bdf50183bae91492ab329ddcf959f8fe336ddbed7e2f257bbd74f9c02329ef8",
+        "target_digest": "8276c86051c733062e8d8f5f5fa1198b05f94942a1662ad96f00d2c8994fc816"
+      },
+      "source": {
+        "authors": [
+          "Neranga Fernando",
+          "Bhitali Kousik"
+        ],
+        "locator": "Section 6, Question 6.4, printed and PDF page 17",
+        "path": "README.md",
+        "prior_credit": "Fernando and Kousik posed the question and recorded the quartic-base degree-four example in Table 1. Zixuan He proved the complete classification in Theorem 1.",
+        "revision": "eed4962591b59ba6740abe02a8fe4f8f3f4ce689",
+        "sha256": "2bdf50183bae91492ab329ddcf959f8fe336ddbed7e2f257bbd74f9c02329ef8"
+      },
+      "state": "ready",
+      "target_digest": "8276c86051c733062e8d8f5f5fa1198b05f94942a1662ad96f00d2c8994fc816"
     }
   }
 }
