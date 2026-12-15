@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "8276c86051c733062e8d8f5f5fa1198b05f94942a1662ad96f00d2c8994fc816",
       "source": {
-        "revision": "be1a96c13fc12a3e3e5f989df583b2d53c2103a3",
+        "revision": "b315c9e51566684e7f999201cad6d8111dc0358f",
         "path": "README.md",
-        "sha256": "bfe127a40cbf8077d9d62704693eae773cb9f59e18b9a62cbf2a1efc050bd791",
+        "sha256": "0f2bd23fca9d80a6449e80af2a2e1220ee2e883a9395935d9855b53ba902c786",
         "authors": [
           "Neranga Fernando",
           "Bhitali Kousik"
@@ -27,12 +27,12 @@
       },
       "reading": {
         "en": {
-          "statement": "Let $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$. Prove that the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\\not\\equiv9\\pmod{12}$, and the binary determinant specified below is one.",
+          "statement": "Fernando and Kousik ask which pairs of field order and extension degree make this polynomial a permutation of the field.\n\nHe’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\\not\\equiv9\\pmod{12}$, and the binary determinant specified below is one.",
           "title": "Fernando–Kousik Question 6.4 on permutation in the four-term exponent family",
           "value": "The target captures the degree exclusion and the explicit arithmetic test for every even prime power in the original question."
         },
         "zh": {
-          "statement": "令 $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$。证明多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\\not\\equiv9\\pmod{12}$，且下述二元行列式等于一。",
+          "statement": "Fernando 与 Kousik 问哪些基域阶和扩张次数使这个多项式在该域上置换。\n\n下述形式化充要条件出自 He 的定理 1。 令 $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$。多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\\not\\equiv9\\pmod{12}$，且下述二元行列式等于一。",
           "title": "Fernando–Kousik 问题 6.4：四项指数族的置换判据",
           "value": "目标刻画原题中每个偶素数幂所对应的扩张次数排除与显式算术检验。"
         }
