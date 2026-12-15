@@ -2,13 +2,13 @@
 
 ## Original statement
 
-Fernando and Kousik ask which pairs of field order and extension degree make this polynomial a permutation of the field.
+In *A further study of polynomial* $g_{n,q}$ *over finite fields*, Fernando and Kousik ask which pairs of field order and extension degree make this polynomial a permutation of the field.
 
 He’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\cdot q^0+(q-2)\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\not\equiv9\pmod{12}$, and the binary determinant specified below is one.
 
 ## Source or original work
 
-Neranga Fernando and Bhitali Kousik, A further study of the polynomial indexed by n and q over finite fields. arXiv:2606.01037v1, 31 May 2026. Section 6, Question 6.4, printed and PDF page 17.
+Neranga Fernando and Bhitali Kousik, arXiv:2606.01037v1, 31 May 2026. DOI 10.48550/arXiv.2606.01037. Question 6.4.
 
 ## Definitions and assumptions
 
@@ -24,17 +24,17 @@ Location: Section 6, Question 6.4, printed and PDF page 17
 
 Fernando and Kousik posed the question and recorded the quartic-base degree-four example in Table 1. Zixuan He proved the complete classification in Theorem 1.
 
-Previous manuscript commit: `be1a96c13fc12a3e3e5f989df583b2d53c2103a3`
+Previous manuscript commit: `b315c9e51566684e7f999201cad6d8111dc0358f`
 
 ## 中文题面
 
-Fernando 与 Kousik 问哪些基域阶和扩张次数使这个多项式在该域上置换。
+在《有限域上多项式 $g_{n,q}$ 的进一步研究》中，Fernando 与 Kousik 问哪些基域阶和扩张次数使这个多项式在该域上置换。
 
 下述形式化充要条件出自 He 的定理 1。 令 $n=(q-1)\cdot q^0+(q-2)\cdot q^2+q^e+q^{e+2}$。多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\not\equiv9\pmod{12}$，且下述二元行列式等于一。
 
 ## 中文来源说明
 
-Neranga Fernando 与 Bhitali Kousik，《有限域上以 n 和 q 为下标的多项式的进一步研究》。arXiv:2606.01037v1，2026 年 5 月 31 日。第六节，问题 6.4，印刷及 PDF 第 17 页。
+Neranga Fernando 与 Bhitali Kousik，arXiv:2606.01037v1，2026 年 5 月 31 日。DOI 10.48550/arXiv.2606.01037。第 6.4 题。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
