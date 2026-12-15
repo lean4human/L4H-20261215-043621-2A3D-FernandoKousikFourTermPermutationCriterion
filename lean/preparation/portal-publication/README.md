@@ -10,9 +10,9 @@ The portal freezes the statement below and registers the exact [Lean target](../
 
 ## Original statement
 
-    In *A further study of polynomial* $g_{n,q}$ *over finite fields*, Fernando and Kousik ask which pairs of field order and extension degree make this polynomial a permutation of the field.
+    **Original question.** In *A further study of polynomial* $g_{n,q}$ *over finite fields*, Fernando and Kousik ask which even prime powers $q>2$ and integers $e>2$ make the displayed polynomial a permutation of the field of cardinality $q^e$.
     
-    He’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\cdot q^0+(q-2)\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\not\equiv9\pmod{12}$, and the binary determinant specified below is one.
+    **Formalized classification.** He’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\cdot q^0+(q-2)\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\not\equiv9\pmod{12}$, and the binary determinant specified below is one.
 
 ## Source or original work
 
@@ -32,13 +32,13 @@ Location: Section 6, Question 6.4, printed and PDF page 17
 
 Fernando and Kousik posed the question and recorded the quartic-base degree-four example in Table 1. Zixuan He proved the complete classification in Theorem 1.
 
-Previous manuscript commit: `b315c9e51566684e7f999201cad6d8111dc0358f`
+Previous manuscript commit: `b151c63854759868aa1fd311e23ddfab599f5528`
 
 ## 中文题面
 
-在《有限域上多项式 $g_{n,q}$ 的进一步研究》中，Fernando 与 Kousik 问哪些基域阶和扩张次数使这个多项式在该域上置换。
+**原问。** 在《有限域上多项式 $g_{n,q}$ 的进一步研究》中，Fernando 与 Kousik 问哪些大于二的偶素数幂 $q$ 和大于二的整数 $e$ 使所列多项式在阶为 $q^e$ 的扩张域上置换。
 
-下述形式化充要条件出自 He 的定理 1。 令 $n=(q-1)\cdot q^0+(q-2)\cdot q^2+q^e+q^{e+2}$。多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\not\equiv9\pmod{12}$，且下述二元行列式等于一。
+**形式化分类。** 下述形式化充要条件出自 He 的定理 1。 令 $n=(q-1)\cdot q^0+(q-2)\cdot q^2+q^e+q^{e+2}$。多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\not\equiv9\pmod{12}$，且下述二元行列式等于一。
 
 ## 中文来源说明
 
