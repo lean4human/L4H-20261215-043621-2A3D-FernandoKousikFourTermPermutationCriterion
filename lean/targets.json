@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "8276c86051c733062e8d8f5f5fa1198b05f94942a1662ad96f00d2c8994fc816",
       "source": {
-        "revision": "b151c63854759868aa1fd311e23ddfab599f5528",
+        "revision": "eed4962591b59ba6740abe02a8fe4f8f3f4ce689",
         "path": "README.md",
-        "sha256": "67290efacc182a4dc31f25743c4c1189de04a223943c2fdb04d837d9b3c4b964",
+        "sha256": "2bdf50183bae91492ab329ddcf959f8fe336ddbed7e2f257bbd74f9c02329ef8",
         "authors": [
           "Neranga Fernando",
           "Bhitali Kousik"
@@ -27,12 +27,12 @@
       },
       "reading": {
         "en": {
-          "statement": "In *A further study of polynomial* $g_{n,q}$ *over finite fields*, Fernando and Kousik ask which pairs of field order and extension degree make this polynomial a permutation of the field.\n\nHe’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\\not\\equiv9\\pmod{12}$, and the binary determinant specified below is one.",
+          "statement": "**Original question.** In *A further study of polynomial* $g_{n,q}$ *over finite fields*, Fernando and Kousik ask which even prime powers $q>2$ and integers $e>2$ make the displayed polynomial a permutation of the field of cardinality $q^e$.\n\n**Formalized classification.** He’s Theorem 1 gives the classification formalized here. Let $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$. For these inputs, the polynomial $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ permutes $K$ if and only if $e=4$, $h\\not\\equiv9\\pmod{12}$, and the binary determinant specified below is one.",
           "title": "Fernando–Kousik Question 6.4 on permutation in the four-term exponent family",
           "value": "The target captures the degree exclusion and the explicit arithmetic test for every even prime power in the original question."
         },
         "zh": {
-          "statement": "在《有限域上多项式 $g_{n,q}$ 的进一步研究》中，Fernando 与 Kousik 问哪些基域阶和扩张次数使这个多项式在该域上置换。\n\n下述形式化充要条件出自 He 的定理 1。 令 $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$。多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\\not\\equiv9\\pmod{12}$，且下述二元行列式等于一。",
+          "statement": "**原问。** 在《有限域上多项式 $g_{n,q}$ 的进一步研究》中，Fernando 与 Kousik 问哪些大于二的偶素数幂 $q$ 和大于二的整数 $e$ 使所列多项式在阶为 $q^e$ 的扩张域上置换。\n\n**形式化分类。** 下述形式化充要条件出自 He 的定理 1。 令 $n=(q-1)\\cdot q^0+(q-2)\\cdot q^2+q^e+q^{e+2}$。多项式 $g_{n,q}(X)=X^q+S_e(X)^2S_2(X)^{q-2}+S_e(X)S_2(X)^{q-1}$ 在 $K$ 上为置换多项式当且仅当 $e=4$、$h\\not\\equiv9\\pmod{12}$，且下述二元行列式等于一。",
           "title": "Fernando–Kousik 问题 6.4：四项指数族的置换判据",
           "value": "目标刻画原题中每个偶素数幂所对应的扩张次数排除与显式算术检验。"
         }
